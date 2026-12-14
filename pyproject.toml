@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glp1ra-cancer"
+version = "0.1.0"
+description = "Matched landmark analyses of GLP-1RA initiation and obesity-associated cancer"
+requires-python = ">=3.12"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = ["integration: runs the full synthetic pipeline"]
+
+[tool.ruff]
+line-length = 96
+[tool.ruff.lint]
+select = ["F", "E4", "E7", "E9", "I"]
+ignore = ["E402"]
