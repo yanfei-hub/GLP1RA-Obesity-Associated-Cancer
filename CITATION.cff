@@ -1,7 +1,0 @@
-cff-version: 1.2.0
-message: "Please cite the associated study and identify the version of the analysis code used."
-type: software
-title: "GLP-1RA initiation and obesity-associated cancer, Python analysis code"
-authors:
-  - name: "GLP-1RA and obesity-associated cancer study team"
-version: "0.1.0"
