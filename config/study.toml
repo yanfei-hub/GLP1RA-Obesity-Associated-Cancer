@@ -1,0 +1,16 @@
+study_start = "2015-01-01"
+index_end = "2025-06-29"
+cutoff = "2026-06-29"
+confirmation_days = 30
+chunk_size = 100000
+epochs = 6
+alphas = [0.00001, 0.0001, 0.001, 0.01]
+validation_modulus = 5
+trim_quantile = 0.01
+caliper_multiplier = 0.15
+minimum_pairs = 1000
+seed = 20260722
+bootstrap_seed = 20261122
+bootstrap_reps = 500
+simulation_seed = 7913
+simulation_n = 26000
